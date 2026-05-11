@@ -1,11 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web Development</title>
-</head>
-<body>
-  Fiqri Albani Mohede
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Fiqri Albani</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="hero">
+        <h3>Selamat datang di Portofolio Saya</h3>
+        <p>Web Developer | Mobile Enthusiast</p>
+        <img src="image/Spiderman.jpg" alt="Foto Profil Saya" />
+      </section>
+
+      <article id="about">
+        <h2>Tentang Saya</h2>
+        <p>
+          Saya adalah mahasiswa teknik informatika yang sedang belajar mengenai
+          frontend development dan membangun website yang responsif, modern,
+          serta nyaman digunakan.
+        </p>
+      </article>
+
+      <section id="education">
+        <h2>Riwayat Pendidikan</h2>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Tahun</th>
+              <th>Institusi</th>
+              <th>Jurusan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2024 - Sekarang</td>
+              <td>Universitas Islam Riau</td>
+              <td>Teknik Informatika</td>
+            </tr>
+            <tr>
+              <td>2021 - 20224</td>
+              <td>SMK YPPI</td>
+              <td>Teknik Komputer dan Jaringan</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-list">
+          <div class="project-card">
+            <h3>TaskHub</h3>
+            <p>
+              Website manajemen tugas yang berfungsi untuk membantu mahasiswa
+              mengatur deadline kuliah.
+            </p>
+            <a
+              href="https://fiqrialbani.github.io/My-FirstProject/"
+              target="_blank"
+            >
+              Lihat Project
+            </a>
+          </div>
+
+          <div class="project-card">
+            <h3>OKMU UI/UX Prototype</h3>
+            <p>
+              Desain prototype aplikasi ojek khusus mahasiswa UIR. Membawa
+              konsep antarmuka yang modern dan fungsional untuk menjembatani
+              mahasiswa yang ingin bergabung menjadi driver kampus dengan proses
+              yang sangat praktis
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Hubungi Saya</h2>
+        <form action="" method="POST">
+          <div>
+            <label for="name">Nama Lengkap</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+
+          <div>
+            <label for="email">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="contoh@gmail.com"
+              required
+            />
+          </div>
+
+          <div>
+            <label for="messege">Pesan:</label>
+            <textarea id="messege" name="messege" rows="4" required></textarea>
+          </div>
+
+          <button type="submit">Kirim Pesan</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2024 Fiqri Albani. All rights reserved.</p>
+    </footer>
+  </body>
 </html>
