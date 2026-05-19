@@ -1,123 +1,185 @@
 <!doctype html>
-<html lang="en">
+<html lang="id" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portofolio Saya</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Portofolio | Fiqri Albani</title>
+    <link href="./output.css" rel="stylesheet">
+    
+    <style>
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in {
+        animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        opacity: 0;
+      }
+      .delay-100 { animation-delay: 100ms; }
+      .delay-200 { animation-delay: 200ms; }
+      .delay-300 { animation-delay: 300ms; }
+      .delay-400 { animation-delay: 400ms; }
+    </style>
   </head>
-  <body>
-    <header>
-      <h1>Fiqri Albani</h1>
-      <nav>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
+  <body class="bg-zinc-950 text-zinc-400 font-sans antialiased leading-relaxed selection:bg-zinc-300 selection:text-zinc-900 relative overflow-x-hidden">
+    
+    <div class="absolute top-0 inset-x-0 h-[600px] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-zinc-800/30 via-zinc-950/0 to-transparent -z-10 pointer-events-none"></div>
+
+    <header class="fixed top-0 w-full z-50 backdrop-blur-xl bg-zinc-950/60 border-b border-zinc-800/50 transition-all">
+      <div class="container mx-auto px-6 py-4 flex flex-col sm:flex-row justify-between items-center animate-fade-in">
+        <h1 class="text-xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-zinc-100 to-zinc-500 mb-4 sm:mb-0 tracking-tight">Fiqri Albani.</h1>
+        <nav>
+          <ul class="flex space-x-1 text-sm font-medium">
+            <li><a href="#about" class="px-4 py-2 rounded-full hover:bg-zinc-800/50 hover:text-zinc-100 transition-all duration-300">About</a></li>
+            <li><a href="#projects" class="px-4 py-2 rounded-full hover:bg-zinc-800/50 hover:text-zinc-100 transition-all duration-300">Projects</a></li>
+            <li><a href="#contact" class="px-4 py-2 rounded-full hover:bg-zinc-800/50 hover:text-zinc-100 transition-all duration-300">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <main>
-      <section id="hero">
-        <h3>Selamat datang di Portofolio Saya</h3>
-        <p>Web Developer | Mobile Enthusiast</p>
-        <img src="image/Spiderman.jpg" alt="Foto Profil Saya" />
+
+    <main class="pt-24">
+      <section id="hero" class="container mx-auto px-6 py-24 md:py-32 text-center flex flex-col items-center">
+        <div class="relative inline-block mb-8 animate-fade-in delay-100">
+          <div class="absolute inset-0 bg-gradient-to-tr from-zinc-500 to-zinc-200 rounded-2xl blur-md opacity-30 animate-pulse"></div>
+          <img 
+            src="image/Spiderman.jpg" 
+            alt="Foto Profil Saya" 
+            class="relative w-36 h-36 mx-auto rounded-2xl object-cover border border-zinc-700/50 shadow-2xl ring-4 ring-zinc-950 transition-transform duration-500 hover:scale-105"
+          />
+        </div>
+        
+        <h3 class="text-4xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-b from-white via-zinc-200 to-zinc-600 mb-6 tracking-tight animate-fade-in delay-200 pb-2">
+          Selamat Datang di <br class="hidden md:block" /> Portofolio Saya
+        </h3>
+        <p class="text-lg md:text-xl text-zinc-500 font-medium max-w-2xl mx-auto animate-fade-in delay-300">
+          Web Developer <span class="mx-3 text-zinc-700">&bull;</span> Mobile Enthusiast
+        </p>
       </section>
 
-      <article id="about">
-        <h2>Tentang Saya</h2>
-        <p>
-          Saya adalah mahasiswa teknik informatika yang sedang belajar mengenai
-          frontend development dan membangun website yang responsif, modern,
-          serta nyaman digunakan.
-        </p>
+      <article id="about" class="py-24 border-t border-zinc-900/50 relative">
+        <div class="container mx-auto px-6 max-w-3xl text-center animate-fade-in delay-200">
+          <h2 class="text-3xl font-bold text-zinc-100 mb-8 tracking-tight">Tentang Saya</h2>
+          <p class="text-zinc-400 text-lg md:text-xl leading-relaxed font-light">
+            Saya adalah mahasiswa teknik informatika yang bersemangat dalam ranah 
+            <strong class="text-zinc-200 font-medium">frontend development</strong>. Saya senang bereksperimen untuk merancang antarmuka website yang tidak hanya modern dan responsif, tetapi juga memberikan pengalaman yang nyaman bagi penggunanya.
+          </p>
+        </div>
       </article>
 
-      <section id="education">
-        <h2>Riwayat Pendidikan</h2>
-        <table border="1">
-          <thead>
-            <tr>
-              <th>Tahun</th>
-              <th>Institusi</th>
-              <th>Jurusan</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>2024 - Sekarang</td>
-              <td>Universitas Islam Riau</td>
-              <td>Teknik Informatika</td>
-            </tr>
-            <tr>
-              <td>2021 - 20224</td>
-              <td>SMK YPPI</td>
-              <td>Teknik Komputer dan Jaringan</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section id="projects">
-        <h2>Projects</h2>
-
-        <div class="project-list">
-          <div class="project-card">
-            <h3>TaskHub</h3>
-            <p>
-              Website manajemen tugas yang berfungsi untuk membantu mahasiswa
-              mengatur deadline kuliah.
-            </p>
-            <a
-              href="https://fiqrialbani.github.io/My-FirstProject/"
-              target="_blank"
-            >
-              Lihat Project
-            </a>
+      <section id="education" class="container mx-auto px-6 py-24 max-w-4xl border-t border-zinc-900/50">
+        <h2 class="text-3xl font-bold text-zinc-100 mb-12 text-center tracking-tight animate-fade-in delay-100">Riwayat Pendidikan</h2>
+        
+        <div class="grid gap-6 md:grid-cols-2 animate-fade-in delay-200">
+          <div class="bg-zinc-900/30 border border-zinc-800/80 rounded-2xl p-6 flex flex-col justify-center hover:bg-zinc-900/60 transition-colors duration-300">
+            <span class="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-2">2024 - Sekarang</span>
+            <h4 class="text-xl font-bold text-zinc-200 mb-1">Universitas Islam Riau</h4>
+            <p class="text-zinc-400">Teknik Informatika</p>
           </div>
-
-          <div class="project-card">
-            <h3>OKMU UI/UX Prototype</h3>
-            <p>
-              Desain prototype aplikasi ojek khusus mahasiswa UIR. Membawa
-              konsep antarmuka yang modern dan fungsional untuk menjembatani
-              mahasiswa yang ingin bergabung menjadi driver kampus dengan proses
-              yang sangat praktis
-            </p>
+          
+          <div class="bg-zinc-900/30 border border-zinc-800/80 rounded-2xl p-6 flex flex-col justify-center hover:bg-zinc-900/60 transition-colors duration-300">
+            <span class="text-xs font-bold tracking-widest text-zinc-500 uppercase mb-2">2021 - 2024</span>
+            <h4 class="text-xl font-bold text-zinc-200 mb-1">SMK YPPI</h4>
+            <p class="text-zinc-400">Teknik Komputer dan Jaringan</p>
           </div>
         </div>
       </section>
 
-      <section id="contact">
-        <h2>Hubungi Saya</h2>
-        <form action="" method="POST">
-          <div>
-            <label for="name">Nama Lengkap</label>
-            <input type="text" id="name" name="name" required />
+      <section id="projects" class="py-24 border-t border-zinc-900/50 relative">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-zinc-900/20 via-transparent to-transparent -z-10"></div>
+        
+        <div class="container mx-auto px-6 max-w-5xl">
+          <h2 class="text-3xl font-bold text-zinc-100 mb-12 text-center tracking-tight animate-fade-in delay-100">Project Pilihan</h2>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="group relative bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-8 flex flex-col h-full hover:-translate-y-2 hover:border-zinc-700/80 hover:shadow-[0_0_40px_-15px_rgba(255,255,255,0.1)] transition-all duration-500 animate-fade-in delay-200">
+              <div class="absolute inset-0 bg-gradient-to-b from-zinc-800/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl rounded-t-2xl pointer-events-none"></div>
+              
+              <h3 class="text-2xl font-bold text-zinc-100 mb-3 relative z-10">TaskHub</h3>
+              <p class="text-zinc-400 mb-8 flex-grow leading-relaxed relative z-10">
+                Website manajemen tugas yang dirancang khusus untuk membantu mahasiswa
+                mengatur deadline kuliah agar lebih terstruktur dan efisien.
+              </p>
+              
+              <a 
+                href="https://fiqrialbani.github.io/My-FirstProject/" 
+                target="_blank"
+                class="inline-flex justify-center items-center bg-zinc-100 text-zinc-950 font-semibold py-3 px-6 rounded-xl hover:bg-white hover:scale-[1.02] active:scale-95 transition-all w-max text-sm shadow-[0_0_20px_-5px_rgba(255,255,255,0.3)] relative z-10"
+              >
+                Lihat Project 
+                <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+              </a>
+            </div>
+
+            <div class="group relative bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-8 flex flex-col h-full hover:-translate-y-2 hover:border-zinc-700/80 hover:shadow-[0_0_40px_-15px_rgba(255,255,255,0.1)] transition-all duration-500 animate-fade-in delay-300">
+              <div class="absolute inset-0 bg-gradient-to-b from-zinc-800/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl pointer-events-none"></div>
+              
+              <h3 class="text-2xl font-bold text-zinc-100 mb-3 relative z-10">OKMU Prototype</h3>
+              <p class="text-zinc-400 mb-8 flex-grow leading-relaxed relative z-10">
+                Desain UI/UX prototype aplikasi ojek khusus mahasiswa UIR. 
+                Mengusung konsep antarmuka yang fungsional untuk menjembatani 
+                mahasiswa yang ingin bergabung menjadi driver kampus.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="container mx-auto px-6 py-24 max-w-xl border-t border-zinc-900/50">
+        <div class="text-center mb-12 animate-fade-in delay-100">
+          <h2 class="text-3xl font-bold text-zinc-100 mb-4 tracking-tight">Mari Berkolaborasi</h2>
+          <p class="text-zinc-500">Punya ide proyek atau ingin berdiskusi? Jangan ragu untuk mengirim pesan.</p>
+        </div>
+
+        <form action="" method="POST" class="bg-zinc-900/30 border border-zinc-800/80 rounded-2xl p-8 shadow-2xl backdrop-blur-sm animate-fade-in delay-200">
+          <div class="mb-5">
+            <label for="name" class="block text-sm font-medium text-zinc-300 mb-2">Nama Lengkap</label>
+            <input 
+              type="text" 
+              id="name" 
+              name="name" 
+              required 
+              class="w-full px-5 py-3.5 bg-zinc-950/50 border border-zinc-800 rounded-xl text-zinc-200 focus:outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 transition-all placeholder-zinc-700"
+              placeholder="Masukkan nama Anda"
+            />
           </div>
 
-          <div>
-            <label for="email">Email:</label>
+          <div class="mb-5">
+            <label for="email" class="block text-sm font-medium text-zinc-300 mb-2">Email</label>
             <input
               type="email"
               id="email"
               name="email"
-              placeholder="contoh@gmail.com"
               required
+              class="w-full px-5 py-3.5 bg-zinc-950/50 border border-zinc-800 rounded-xl text-zinc-200 focus:outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 transition-all placeholder-zinc-700"
+              placeholder="contoh@gmail.com"
             />
           </div>
 
-          <div>
-            <label for="messege">Pesan:</label>
-            <textarea id="messege" name="messege" rows="4" required></textarea>
+          <div class="mb-8">
+            <label for="messege" class="block text-sm font-medium text-zinc-300 mb-2">Pesan</label>
+            <textarea 
+              id="messege" 
+              name="messege" 
+              rows="4" 
+              required
+              class="w-full px-5 py-3.5 bg-zinc-950/50 border border-zinc-800 rounded-xl text-zinc-200 focus:outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 transition-all resize-none placeholder-zinc-700"
+              placeholder="Tulis pesan Anda di sini..."
+            ></textarea>
           </div>
 
-          <button type="submit">Kirim Pesan</button>
+          <button 
+            type="submit"
+            class="w-full bg-zinc-100 text-zinc-950 font-bold py-4 px-4 rounded-xl hover:bg-white hover:shadow-[0_0_20px_-5px_rgba(255,255,255,0.3)] active:scale-[0.98] transition-all duration-300"
+          >
+            Kirim Pesan
+          </button>
         </form>
       </section>
     </main>
-    <footer>
-      <p>&copy; 2024 Fiqri Albani. All rights reserved.</p>
+
+    <footer class="border-t border-zinc-900/80 bg-zinc-950 text-zinc-600 text-center py-10 text-sm">
+      <p>&copy; 2024 Fiqri Albani. Dibuat dengan Tailwind CSS.</p>
     </footer>
   </body>
 </html>
